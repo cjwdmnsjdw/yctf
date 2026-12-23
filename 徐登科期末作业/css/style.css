@@ -1,0 +1,250 @@
+body{
+    background-color: rgb(101, 183, 230); 
+    margin:auto; /* 自动计算页面外边距 */
+    font-family: 微软雅黑; 
+	font-size: 14px; /* 设置页面默认文字字号 */
+	font-weight: bold; /* 页面文字为粗体 */
+	color: #FFF; /* 页面默认文字颜色为白色 */
+}
+
+*{
+    font-size: 20px; /* 设置全局默认字号 */
+    margin: 0; /* 清除元素默认外边距 */
+    padding: 0; /* 清除元素默认内边距 */
+    list-style: none; /* 清除列表项目符号 */
+    text-decoration: none; /* 清除链接默认下划线 */
+}
+
+/* 顶部导航栏容器：设置导航栏位置、宽度和背景色 */
+.nav{
+    position: relative;
+    left: 10%;
+    width: 80%;
+    background-color: #f9ff57;
+    z-index: 100;
+}
+
+/* 导航栏里都是浮动项，用这个撑住高度，不用 overflow 也不用写死高度 */
+.nav::after{
+    content: "";
+    display: block;
+    clear: both;
+}
+
+/* 导航链接项：让列表项横向排列并居中 */
+.navlist li{
+    margin-left: 50px; /* 设置导航项之间的间距 */
+    float: left; 
+    height: 40px; 
+    width: 100px; 
+    line-height:40px; /* 字在导航项中垂直居中 */
+    text-align: center; /* 字在导航项中水平居中 */
+}
+
+/* 导航链接文字：将链接区域扩展为整个导航项 */
+.navlist a{
+    display: block; /* 将链接显示为块级元素 */
+    color: black; /* 设置导航文字颜色为黑色 */
+}
+
+/* 导航列表容器：控制导航整体居中和宽度 */
+.navlist{
+    margin: auto; /* 使导航列表在容器中居中 */
+    width: 800px; /* 限制导航列表宽度 */
+}
+
+/* 鼠标悬停在导航链接上时的背景效果 */
+.navlist a:hover{
+    background: whitesmoke; /* 悬停时保持亮黄色背景 */
+}
+
+.current{
+    background:#5d9de2;
+}
+
+/* 顶部辅助文字区域：向右浮动并设置较小字号 */
+.top2{
+    font-size: 3px; /* 设置辅助文字的字号 */
+    height: 20px; /* 设置区域高度 */
+    border: 1px none red; /* 保留占位边框设置，边框不可见 */
+    float: right; /* 将区域靠右浮动 */
+}
+
+/* 首页顶部横幅区域：设置内容居中区域的位置和尺寸 */
+.main{
+    /* 相对定位 */
+    position: relative;
+    left: 10%;
+    width: 80%; /* 横幅占页面宽度的80% */
+    border: 1px none black; /* 保留占位边框设置，边框不可见 */
+    height: 400px; /* 固定横幅区域高度 */
+}
+
+/* 首页内容区域：设置浅蓝色内容区和尺寸 */
+.side{
+    background-color: #5d9de2; 
+    /* 相对定位*/
+    position: relative;
+    left: 10%;
+    width: 80%; 
+    border: 1px none red; 
+    height: 550px; 
+}
+
+/* 首页右侧文字内容区域：设置相对位置和宽度 */
+.side1{
+    /* 相对定位 */
+    position: relative;
+    top: 15px;
+    height: 800px; /* 设置文字区域高度 */
+    width: 80%; /* 文字区域占内容区宽度的80% */
+    float: right; 
+    border: 1px none yellow; 
+}
+
+/* 首页文字段落：增加段落行距以提高可读性 */
+.side p{
+    line-height: 35px; /* 设置段落文字行高 */
+}
+
+/* 首页左侧图片区域：设置位置、尺寸和宽度 */
+.side2{
+    /* 相对定位 */
+    position: relative;
+    top: 15px;
+    left: 10px;
+    height: 800px; 
+    width: 20%; 
+    border: 2px none black; 
+}
+
+/* 同名电影页面主容器：设置浅蓝色背景和固定尺寸 */
+.dian{
+    background-color: #5d9de2; /* 设置电影页面主容器背景色 */
+    /* 相对定位 */
+    position: relative;         
+    left: 10%;
+    width: 80%; 
+    border: 1px none black; 
+    height: 800px; 
+}
+
+/* 电影资料区域：设置字体、字号和展示位置 */
+.dian1{
+    font-family:'微软雅黑', Helvetica, sans-serif; /* 设置电影资料文字字体 */
+    font-size: 18px; /* 设置电影资料字号 */
+    /* 相对定位 */
+    position: relative;
+    height: 250px; /* 固定资料区域高度 */
+    border: 2px none yellow; 
+    left: 172.5px;
+    width: 80%; 
+}
+
+.dian2{
+    font-family:'微软雅黑', Helvetica, sans-serif; /* 设置电影资料文字字体 */
+    font-size: 18px; /* 设置电影资料字号 */
+    /* 绝对定位 */
+    position: absolute;
+    height: 250px; /* 固定资料区域高度 */
+    border: 2px none yellow; 
+    left: 172.5px;
+    width: 80%; 
+}
+
+/* 页面底部版权区域：设置文字颜色、位置和尺寸 */
+.buttom{
+    color: black; /* 设置版权文字颜色为黑色 */
+    /* 绝对定位 */
+    position: absolute;
+    left: 580px;
+    font-family: 微软雅黑; /* 设置版权文字字体 */
+    font-size: 10px; /* 设置版权文字字号 */
+    border: 2px none red; /* 保留占位边框设置，边框不可见 */
+    height: 200px; /* 设置版权区域高度 */
+}
+
+/* 图片欣赏页面容器：设置浅蓝色背景和固定尺寸 */
+.tu{
+    background-color:#5d9de2; /* 设置图片展示区背景色 */
+    border: 2px none red; /* 保留占位边框设置，边框不可见 */
+    height: 620px; /* 固定图片展示区高度 */
+    width: 80%; /* 展示区占页面宽度的80% */
+    margin: 0 auto; /* 设置展示区水平居中 */ 
+}
+
+/* 图片欣赏第一行图片容器 */
+.tu1{
+    border: 2px none blueviolet; /* 保留占位边框设置，边框不可见 */
+}
+
+/* 图片欣赏第二行图片容器：向下偏移以形成上下间距 */
+.tu2{
+    border: 2px none blueviolet; /* 保留占位边框设置，边框不可见 */
+    /* 相对定位 */
+    position: relative;
+    top: 20px;
+}
+
+/* 图片欣赏区图片：统一设置图片宽度 */
+.tu img{
+    width: 30%; /* 每张图片占展示区宽度的30% */
+}
+
+/* 所有链接悬停效果：添加圆角、文字及阴影变化 */
+a:hover{
+    text-decoration: none; /* 悬停时不显示下划线 */
+    border-radius: 5px; /* 为悬停区域添加圆角 */
+    color: fuchsia; /* 悬停时将文字设为紫红色 */
+    background: white; /* 悬停时使用黄绿色背景 */
+    box-shadow: 8px 8px 8px 0px; /* 为悬停区域添加阴影效果 */
+}
+
+/* 页面标题文字：设置装饰性大字号和特殊字体 */
+span{
+    font-size: 80px; /* 设置标题文字的大字号 */
+    color: greenyellow; /* 设置标题文字为黄绿色 */
+    font-family: 华文琥珀; /* 使用华文琥珀字体 */
+}
+
+/* 二级导航*/
+
+/* 父项当定位基准 */
+.navlist > li{ position: relative; }
+
+/* 二级菜单：平时藏起来，浮在下面，不占位置 */
+.navlist > li > ul{
+    display: none;
+    position: absolute;
+    top: 40px;
+    left: 0;
+    width: 100px;
+    background: #f9ff57;
+    z-index: 100;
+}
+
+/* 鼠标放到一级项上，拉开 */
+.navlist > li:hover > ul{ display: block; }
+
+/* 二级项竖排，不继承一级项的浮动和左边距 */
+.navlist > li > ul > li{
+    float: none;
+    margin-left: 0;
+    height: 40px;
+    width: 100px;
+    line-height: 40px;
+    text-align: center;
+}
+
+.db{
+    float: left;    
+    margin-right: 20px; 
+}
+
+.msg{background-color: #5d9de2; /* 设置留言板背景色 */
+    position: relative;
+    left: 10%;
+    width: 80%; 
+    border: 1px none black; 
+    height: 500px; 
+}
